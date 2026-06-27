@@ -1,7 +1,18 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
+      {
+        protocol: "https",
+        hostname: "*.supabase.co", // حتمي لتشغيل صور المخزن الخاص بك مستقبلاً
+      },
+    ],
+  },
 };
 
 export default nextConfig;
